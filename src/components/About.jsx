@@ -15,7 +15,7 @@ const About = () => {
         </div>
         <div className="bg-gray-800 p-6 rounded-lg flex-1">
           <h3 className="font-semibold mb-2">Seamless Collaboration</h3>
-          <p>Proficient in Git workflows and agile methodologies, working closely with design and backend teams to deliver features.</p>
+          <p>I am comfortable working with Git and collaborating effectively in a team environment.</p>
         </div>
       </div>
     </section>
