@@ -43,9 +43,16 @@ const projectsData = [
   //   demo: "#",
   // },
 
-
-
-
+  {
+    id: 4,
+    category: "Frontend",
+    title: "Weather Dashboard",
+    tech: "React, OpenWeather API, Tailwind CSS",
+    description:
+      "A real-time weather application that fetches data from the OpenWeather API. Features include dynamic backgrounds based on weather conditions and a 5-day forecast.",
+    github: "https://github.com/Chanchala7654321/Weather_App",
+    demo: "https://weather-app-tau-one-86.vercel.app/",
+  },
   {
     id: 5,
     category: "Frontend",
@@ -75,9 +82,17 @@ const projectsData = [
       "Implemented an interactive quantity counter and Trip Calculator using JavaScript to enhance user experience and functionality. Designed a modern and responsive UI to effectively highlight product details.",
     github: "https://github.com/Chanchala7654321/Trip-Calculator",
     demo: "https://chanchala7654321.github.io/Trip-Calculator/",
-  }
-
-
+  },
+  {
+    id: 9,
+    category: "Games",
+    title: "Number Guessing Game",
+    tech: "JavaScript, CSS3, HTML5",
+    description:
+      "An interactive logic game where users guess a hidden number. Includes score tracking, high-score persistence, and dynamic UI feedback based on user input.",
+    github: "https://github.com/Chanchala7654321/Guess-Game",
+    demo: "https://guess-game-theta-six.vercel.app/",
+  },
 ];
 
 export default function Projects() {
@@ -103,10 +118,11 @@ export default function Projects() {
             <button
               key={cat}
               onClick={() => setFilter(cat)}
-              className={`px-4 py-2 rounded-full font-medium transition ${filter === cat
+              className={`px-4 py-2 rounded-full font-medium transition ${
+                filter === cat
                   ? "bg-blue-600 text-white"
                   : "bg-gray-700 text-gray-300 hover:bg-gray-600"
-                }`}
+              }`}
             >
               {cat}
             </button>

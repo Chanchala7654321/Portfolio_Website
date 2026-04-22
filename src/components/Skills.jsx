@@ -7,7 +7,7 @@ const skills = [
       { name: "HTML5/CSS3", level: 90 },
       { name: "JavaScript (ES6+)", level: 55 },
       { name: "React / Hooks", level: 35 },
-      { name: "TypeScript", level: 20 },
+      // { name: "TypeScript", level: 20 },
     ],
   },
   {
@@ -23,9 +23,9 @@ const skills = [
     category: "Backend & Tools",
     items: [
       { name: "Node.js (Basic)", level: 50 },
-      { name: "MongoDB/Firestore", level: 75 },
+      { name: "MongoDB", level: 75 },
       { name: "Git & GitHub", level: 70 },
-      { name: "Webpack / Vite", level: 50 },
+      { name: "Vite", level: 50 },
     ],
   },
 ];
